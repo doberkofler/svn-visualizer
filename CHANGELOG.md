@@ -1,3 +1,5 @@
+## [0.2.2](https://github.com/doberkofler/svn-visualizer/compare/v0.2.1...v0.2.2) (2026-12-31)
+
 ## [0.2.1](https://github.com/doberkofler/svn-visualizer/compare/v0.2.0...v0.2.1) (2026-11-30)
 
 # [0.2.0](https://github.com/doberkofler/svn-visualizer/compare/v0.1.1...v0.2.0) (2026-09-25)
