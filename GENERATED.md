@@ -24,7 +24,7 @@ The following tasks were executed during the generation process:
 Some initialization steps were marked as *(Skipped)*. Use the guidance below to complete them yourself:
 - [ ] **Install dependencies manually:** Run `pnpm install` from the project root.
 - [ ] **Create and push GitHub repository manually:** Verify GitHub CLI auth with `gh auth status`, then run `gh repo create svn-visualizer --public --source=. --remote=origin --push`.
-- [ ] **Run CI checks manually:** After dependencies are installed, run `pnpm run ci`.
+- [ ] **Run CI checks manually:** After dependencies are installed, run `pnpm run verify`.
 
 ---
 

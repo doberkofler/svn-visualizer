@@ -28,7 +28,7 @@ pnpm release -- patch   # or minor / major
 ```
 
 This will automatically:
-1. Run the CI suite (`pnpm run ci`).
+1. Run the CI suite (`pnpm run verify`).
 2. Bump the version in `package.json`.
 3. Update the `CHANGELOG.md` using `conventional-changelog` with the Angular preset.
 4. Commit, tag, and push the changes.

@@ -30,7 +30,7 @@
 		"lint": "oxlint",
 		"format": "oxfmt --write",
 		"format:check": "oxfmt --check",
-		"ci": "pnpm run typecheck && pnpm run lint && pnpm run format:check && pnpm run build && pnpm run test",
+		"verify": "pnpm run typecheck && pnpm run lint && pnpm run format:check && pnpm run build && pnpm run test",
 		"test": "vitest run --coverage",
 		"release": "release-it",
 		"prepublishOnly": "pnpm run build",

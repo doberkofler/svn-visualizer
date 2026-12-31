@@ -37,7 +37,7 @@ jobs:
         run: pnpm install --frozen-lockfile
 
       - name: CI checks (typecheck, lint, format, build, unit, integration)
-        run: pnpm run ci
+        run: pnpm run verify
 
       - name: Coveralls
         uses: coverallsapp/github-action@v2

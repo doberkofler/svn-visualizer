@@ -4,7 +4,7 @@ This document provides essential instructions for autonomous agents (like Cursor
 
 ## Build/Lint/Test
 
-- `pnpm run ci`: Runs lint, build, and all tests.
+- `pnpm run verify`: Runs lint, build, and all tests.
 - `pnpm run dev`: Rebuilds the CLI in watch mode.
 - `pnpm run test`: Runs unit tests.
 - `pnpm exec vitest <file>`: Runs a specific test file.
@@ -24,7 +24,7 @@ A Node.js CLI that incrementally gathers SVN history and generates a self-contai
 - **Check types:** `pnpm run typecheck`
 - **Check formatting:** `pnpm run format:check`
 - **Run all tests:** `pnpm run test` (uses `vitest` with coverage)
-- **Run CI suite:** `pnpm run ci` (lint + build + test)
+- **Run CI suite:** `pnpm run verify` (lint + build + test)
 
 ### Targeted Testing
 
@@ -78,7 +78,7 @@ This project uses a layered configuration approach:
 
 No task involving code changes is considered complete until the agent provides the following "Evidence of Done" in its final response:
 
-1. **CI Verification:** The agent MUST run `pnpm run ci` and include the full terminal output (showing `Found 0 warnings and 0 errors` and `Tests passed`).
+1. **CI Verification:** The agent MUST run `pnpm run verify` and include the full terminal output (showing `Found 0 warnings and 0 errors` and `Tests passed`).
 2. **Test Coverage:** The agent MUST ensure that all new code is covered by tests and all existing tests pass.
 
 **Failure to provide these logs means the task is INCOMPLETE.** The user is encouraged to reject any response that lacks this section.
@@ -86,5 +86,5 @@ No task involving code changes is considered complete until the agent provides t
 ## Git Workflow
 
 - **Conventional Commits:** Adhere to the specification (e.g., `feat:`, `fix:`, `chore:`, `test:`).
-- **Hooks:** Husky runs `pnpm run ci` on pre-commit. Do not bypass hooks.
+- **Hooks:** Husky runs `pnpm run verify` on pre-commit. Do not bypass hooks.
 - **Branches:** Use descriptive branch names like `feat/feature-name` or `fix/issue-description`.

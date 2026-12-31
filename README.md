@@ -58,6 +58,6 @@ Use `--from YYYY-MM-DD` and `--to YYYY-MM-DD` for an inclusive UTC period, or `-
 - `pnpm run format`: Format source files.
 - `pnpm run typecheck`: Check TypeScript.
 - `pnpm run test`: Run unit tests with coverage.
-- `pnpm run ci`: Run all checks, builds, and tests.
+- `pnpm run verify`: Run all checks, builds, and tests.
 
 The project retains the create-template-project marker and generated tooling so template updates remain possible. Release tooling creates GitHub releases only; npm publishing is disabled.
